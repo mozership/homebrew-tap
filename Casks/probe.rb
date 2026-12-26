@@ -6,25 +6,25 @@ cask "probe" do
     end
   end
 
-  version "1.51.1"
+  version "1.52.0"
 
   on_macos do
     on_arm do
-      sha256 "7fb13a71de456571f04913b0d7a1b84e28a209f2bd7ba7305358b4795630c636"
+      sha256 "5714482d3b5fd5cf8591cb7782ba8cbdbc986f266107dc271a35a686b5bc5e36"
       url "https://github.com/mozership/probe/releases/download/v#{version}/probe_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e8bcdf64128aa636886da642cfba1bb3dcf6b24cff236a9757fcb08f8b18b49a"
+      sha256 "dd56ba0277d624d823899e238b4558660ab3187a5092f7b728352479eea05c6d"
       url "https://github.com/mozership/probe/releases/download/v#{version}/probe_darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "68eb5a1c46f251a524f9c5483dbce00f96c558776cccea992bc1bb039dbb0bd3"
+      sha256 "4eec2afdc3cd3bd7481ac8de94030707e98250472f2571d962a369b29c83edcd"
       url "https://github.com/mozership/probe/releases/download/v#{version}/probe_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a350eae1dcccdb02518b2d348c91667326dfb8b606f55114493aa4b2b8cb18d3"
+      sha256 "2390d388bf7d1ff16bea696af6e9cda2a239d4c5b0e4e501c3be2bddc8295857"
       url "https://github.com/mozership/probe/releases/download/v#{version}/probe_linux_x86_64.tar.gz"
     end
   end
